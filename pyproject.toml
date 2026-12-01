@@ -11,7 +11,7 @@
         "casefy>=1.1.0", # String manipulation
         "keyring>=25.7.0", # Access API Keys from system credential manager
         "mcp[cli]>=2.3.0", # Model Context Protocol CLI interface
-        "pydantic>=2.14.1", # Data validation and settings management
+        "pydantic>=2.14.2", # Data validation and settings management
         "pyyaml>=6.0.3", # Read YAML files
         "regex>=2026.9.29", # Regular expression operations
         "sympy>=1.14.0", # Symbolic mathematics library
