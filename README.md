@@ -10,6 +10,14 @@ This repository contains utilities for:
 - **Logging**: Simple, zero-configuration logging
 - **Common Utilities**: Path management, time formatting, and other shared functions
 
+## Development
+
+Use [uv 0.13.10 or later](https://docs.astral.sh/uv/getting-started/installation/) with Python 3.13 to run the locked development suite:
+
+~~~powershell
+uv run --locked --extra dev --python 3.13 pytest
+~~~
+
 ## Installation
 
 ### As a Git Submodule
